@@ -1,6 +1,6 @@
 # 🃏 Blackjack (21) em C
 
-Implementação do clássico jogo de cartas **Blackjack (21)** em linguagem C pura, desenvolvida como projeto de revisão dos fundamentos da linguagem (ponteiros, `structs`, `enums`, modularização e manipulação de entrada/saída).
+Implementação do clássico jogo de cartas **Blackjack (21)** em linguagem C pura, desenvolvida como projeto de revisão dos fundamentos da linguagem.
 
 ## 🎮 Modos de Jogo
 
