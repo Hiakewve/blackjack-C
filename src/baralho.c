@@ -19,10 +19,18 @@ void inicializar(Baralho *baralho){
 
 void embaralhar(Baralho *baralho){
     for(int i = QUANTIDADE_CARTAS_BARALHO - 1; i > 0; i--){
-        int j = rand() % i + 1;
+        int j = rand() % (i + 1);
         Carta temporaria;
         temporaria = baralho->cartas[i];
         baralho->cartas[i] = baralho->cartas[j];
         baralho->cartas[j] = temporaria;
     }
+}
+
+Carta comprarCarta(Baralho *baralho){
+    Carta cartaPuxada = baralho->cartas[baralho->indiceTopo];
+
+    baralho->indiceTopo++;
+    
+    return cartaPuxada;
 }
